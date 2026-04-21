@@ -1620,271 +1620,176 @@ const Footer = () => {
   const currentYear = new Date().getFullYear()
 
   return (
-    <footer className="bg-gradient-to-b from-neutral-900 via-neutral-900 to-black text-white py-24 relative overflow-hidden">
-      {/* Enhanced background decoration */}
-      <div className="absolute inset-0">
-        <div className="absolute top-0 left-1/4 w-96 h-96 bg-emerald-500/10 rounded-full filter blur-3xl animate-pulse"></div>
-        <div className="absolute bottom-0 right-1/4 w-80 h-80 bg-cyan-500/10 rounded-full filter blur-3xl animate-pulse"></div>
-        <div className="absolute top-1/2 left-1/3 w-64 h-64 bg-teal-500/5 rounded-full filter blur-2xl animate-pulse"></div>
-      </div>
+    <footer className="relative bg-neutral-900 text-white">
+      {/* Simplified background */}
+      <div className="absolute inset-0 bg-gradient-to-b from-neutral-900 to-black opacity-50"></div>
 
-      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-1 lg:grid-cols-4 gap-16">
-          {/* Enhanced Brand section */}
-          <div className="col-span-1 lg:col-span-2">
-            <motion.div
-              initial={{ opacity: 0, y: 30 }}
-              whileHover={{ y: -5 }}
-              className="flex flex-col items-center gap-6 mb-8"
-            >
-              <motion.div
-                whileHover={{
-                  scale: 1.05,
-                  rotate: [0, 5, -5, 0]
-                }}
-                className="flex items-center gap-4"
-              >
-                <div className="w-16 h-16 bg-gradient-to-br from-emerald-500 via-cyan-500 to-emerald-600 rounded-2xl flex items-center justify-center shadow-2xl relative overflow-hidden group">
-                  <div className="absolute inset-0 bg-gradient-to-br from-white/20 to-transparent"></div>
-                  <motion.div
-                    animate={{
-                      y: [0, -3, 0],
-                    }}
-                    transition={{
-                      duration: 3,
-                      repeat: Infinity,
-                      ease: "easeInOut"
-                    }}
-                  >
-                    <Leaf className="w-8 h-8 text-white relative z-10" />
-                  </motion.div>
-                </div>
-                <div className="flex flex-col lg:flex-row items-center gap-8">
-                  <div className="relative order-2 lg:order-1">
-                    <img
-                      src="/images/img (6).png"
-                      alt="Citifarm urban farming solution"
-                      className="w-40 h-40 lg:w-32 lg:h-32 rounded-2xl object-cover shadow-xl"
-                      onError={(e) => {
-                        e.currentTarget.src = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='128' height='128' viewBox='0 0 128 128'%3E%3Crect width='128' height='128' fill='%2310b981'/%3E%3Ctext x='50%25' y='50%25' text-anchor='middle' dy='.3em' fill='white' font-family='sans-serif' font-size='14'%3ECitifarm%3C/text%3E%3C/svg%3E";
-                      }}
-                    />
-                  </div>
-                  <div className="flex flex-col text-center lg:text-left">
-                    <motion.span
-                      initial={{ opacity: 0, x: -20 }}
-                      animate={{ opacity: 1, x: 0 }}
-                      transition={{ duration: 0.8, delay: 0.3 }}
-                      className="text-4xl font-bold font-display bg-gradient-to-r from-emerald-400 via-cyan-400 to-emerald-500 bg-clip-text text-transparent"
-                    >
-                      Citifarm
-                    </motion.span>
-                    <motion.p
-                      initial={{ opacity: 0 }}
-                      animate={{ opacity: 1 }}
-                      transition={{ duration: 0.8, delay: 0.5 }}
-                      className="text-neutral-300 leading-relaxed max-w-lg"
-                    >
-                      Transforming urban spaces into sustainable food ecosystems with
-                      <span className="text-white font-semibold">smart, efficient farming solutions</span> that nourish communities and protect our planet.
-                    </motion.p>
-                  </div>
-                </div>
-              </motion.div>
-
-              {/* Enhanced Social Media */}
-              <motion.div
-                initial={{ opacity: 0, y: 20 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.8, delay: 0.7 }}
-                className="flex gap-4 justify-center"
-              >
-                <motion.a
-                  whileHover={{
-                    scale: 1.1,
-                    y: -3
-                  }}
-                  whileTap={{ scale: 0.95 }}
-                  href="https://twitter.com"
-                  className="group w-14 h-14 bg-neutral-800/50 backdrop-blur-sm rounded-2xl flex items-center justify-center hover:bg-emerald-600 transition-all duration-300 shadow-lg hover:shadow-emerald-500/25"
-                >
-                  <div className="absolute inset-0 bg-gradient-to-br from-emerald-600/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 rounded-2xl"></div>
-                  <div className="w-6 h-6 bg-white rounded-full flex items-center justify-center">
-                    <div className="w-3 h-3 bg-gradient-to-br from-emerald-500 to-cyan-500 rounded-full"></div>
-                  </div>
-                </motion.a>
-
-                <motion.a
-                  whileHover={{
-                    scale: 1.1,
-                    y: -3
-                  }}
-                  whileTap={{ scale: 0.95 }}
-                  href="https://linkedin.com"
-                  className="group w-14 h-14 bg-neutral-800/50 backdrop-blur-sm rounded-2xl flex items-center justify-center hover:bg-cyan-600 transition-all duration-300 shadow-lg hover:shadow-cyan-500/25"
-                >
-                  <div className="absolute inset-0 bg-gradient-to-br from-cyan-600/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 rounded-2xl"></div>
-                  <div className="w-6 h-6 bg-white rounded-full flex items-center justify-center">
-                    <div className="w-3 h-3 bg-gradient-to-br from-cyan-500 to-emerald-500 rounded-full"></div>
-                  </div>
-                </motion.a>
-
-                <motion.a
-                  whileHover={{
-                    scale: 1.1,
-                    y: -3
-                  }}
-                  whileTap={{ scale: 0.95 }}
-                  href="https://instagram.com"
-                  className="group w-14 h-14 bg-neutral-800/50 backdrop-blur-sm rounded-2xl flex items-center justify-center hover:bg-purple-600 transition-all duration-300 shadow-lg hover:shadow-purple-500/25"
-                >
-                  <div className="absolute inset-0 bg-gradient-to-br from-purple-600/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 rounded-2xl"></div>
-                  <div className="w-6 h-6 bg-white rounded-full flex items-center justify-center">
-                    <div className="w-3 h-3 bg-gradient-to-br from-purple-500 to-pink-500 rounded-full"></div>
-                  </div>
-                </motion.a>
-              </motion.div>
-            </motion.div>
+      <div className="relative z-10">
+        {/* Newsletter section */}
+        <div className="bg-emerald-600/10 border-b border-emerald-800/30">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <div className="text-center max-w-3xl mx-auto">
+              <h3 className="text-2xl font-bold mb-3 text-white">
+                Stay Connected
+              </h3>
+              <p className="text-gray-300 mb-6">
+                Get updates on urban farming innovations
+              </p>
+              <div className="flex flex-col sm:flex-row gap-3 max-w-md mx-auto">
+                <input
+                  type="email"
+                  placeholder="Enter your email"
+                  className="flex-1 px-4 py-3 bg-neutral-800 border border-neutral-600 rounded-lg text-white placeholder-gray-400 focus:outline-none focus:border-emerald-500"
+                />
+                <button className="px-6 py-3 bg-emerald-600 text-white font-medium rounded-lg hover:bg-emerald-700 transition-colors">
+                  Subscribe
+                </button>
+              </div>
+            </div>
           </div>
-
-          {/* Quick Links */}
-          <motion.div
-            initial={{ opacity: 0, x: 30 }}
-            animate={{ opacity: 1, x: 0 }}
-            transition={{ duration: 0.8, delay: 0.2 }}
-          >
-            <motion.h3
-              initial={{ opacity: 0, y: 10 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.6, delay: 0.4 }}
-              className="font-bold text-xl mb-6 text-white"
-            >
-              Quick Links
-            </motion.h3>
-            <ul className="space-y-4">
-              {['About Us', 'Solutions', 'Impact', 'Contact'].map((link, index) => (
-                <motion.li
-                  key={link}
-                  initial={{ opacity: 0, x: -20 }}
-                  animate={{ opacity: 1, x: 0 }}
-                  transition={{ duration: 0.5, delay: 0.1 + index * 0.1 }}
-                  whileHover={{ x: 8 }}
-                >
-                  <motion.a
-                    href="#"
-                    className="text-neutral-300 hover:text-white transition-colors duration-300 flex items-center gap-2 group"
-                  >
-                    <div className="w-2 h-2 bg-emerald-400 rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
-                    <span>{link}</span>
-                    <ChevronRight className="w-4 h-4 opacity-0 group-hover:opacity-100 transition-opacity duration-300 translate-x-0 group-hover:translate-x-1" />
-                  </motion.a>
-                </motion.li>
-              ))}
-            </ul>
-          </motion.div>
-
-          {/* Enhanced Contact section */}
-          <motion.div
-            initial={{ opacity: 0, x: -30 }}
-            animate={{ opacity: 1, x: 0 }}
-            transition={{ duration: 0.8, delay: 0.3 }}
-          >
-            <motion.h3
-              initial={{ opacity: 0, y: 10 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.6, delay: 0.5 }}
-              className="font-bold text-xl mb-6 text-white"
-            >
-              Get in Touch
-            </motion.h3>
-            <ul className="space-y-4 text-neutral-300">
-              <motion.li
-                initial={{ opacity: 0, x: -20 }}
-                animate={{ opacity: 1, x: 0 }}
-                transition={{ duration: 0.5, delay: 0.6 }}
-                whileHover={{ x: 8 }}
-              >
-                <motion.a
-                  href="mailto:info@citifarm.co.ke"
-                  whileHover={{ color: "rgb(16,185,129)" }}
-                  className="flex items-center gap-3 hover:text-white transition-colors duration-300 group"
-                >
-                  <div className="w-6 h-6 bg-emerald-500/20 rounded-full flex items-center justify-center">
-                    <Mail className="w-4 h-4 text-emerald-400" />
-                  </div>
-                  <span>info@citifarm.co.ke</span>
-                </motion.a>
-              </motion.li>
-
-              <motion.li
-                initial={{ opacity: 0, x: -20 }}
-                animate={{ opacity: 1, x: 0 }}
-                transition={{ duration: 0.5, delay: 0.7 }}
-                whileHover={{ x: 8 }}
-              >
-                <motion.a
-                  href="tel:+254700123456"
-                  whileHover={{ color: "rgb(16,185,129)" }}
-                  className="flex items-center gap-3 hover:text-white transition-colors duration-300 group"
-                >
-                  <div className="w-6 h-6 bg-emerald-500/20 rounded-full flex items-center justify-center">
-                    <Phone className="w-4 h-4 text-emerald-400" />
-                  </div>
-                  <span>+254 700 123 456</span>
-                </motion.a>
-              </motion.li>
-
-              <motion.li
-                initial={{ opacity: 0, x: -20 }}
-                animate={{ opacity: 1, x: 0 }}
-                transition={{ duration: 0.5, delay: 0.8 }}
-                whileHover={{ x: 8 }}
-              >
-                <div className="flex items-center gap-3">
-                  <div className="w-6 h-6 bg-emerald-500/20 rounded-full flex items-center justify-center">
-                    <MapPin className="w-4 h-4 text-emerald-400" />
-                  </div>
-                  <span>Nairobi, Kenya</span>
-                </div>
-              </motion.li>
-            </ul>
-          </motion.div>
         </div>
 
-        {/* Enhanced Copyright section */}
-        <motion.div
-          initial={{ opacity: 0 }}
-          animate={{ opacity: 1 }}
-          transition={{ duration: 1, delay: 1 }}
-          className="border-t border-neutral-800/50 mt-16 pt-12 text-center"
-        >
-          <div className="space-y-4">
-            <p className="text-neutral-400">
-              &copy; {currentYear} Citifarm. All rights reserved.
-            </p>
-            <motion.div
-              initial={{ opacity: 0, scale: 0.9 }}
-              animate={{ opacity: 1, scale: 1 }}
-              transition={{ duration: 0.8, delay: 1.2 }}
-              className="flex items-center justify-center gap-2"
-            >
-              <div className="w-2 h-2 bg-emerald-400 rounded-full"></div>
-              <span className="text-neutral-500 text-sm">Made with 🌱 by Citifarm Team</span>
-            </motion.div>
-            <motion.div
-              initial={{ opacity: 0 }}
-              animate={{ opacity: 1 }}
-              transition={{ duration: 0.8, delay: 1.4 }}
-              className="flex items-center justify-center gap-4 mt-4"
-            >
-              <div className="flex items-center gap-2 text-neutral-500 text-sm">
-                <span>Transforming urban agriculture</span>
-                <div className="w-1 h-1 bg-emerald-400 rounded-full"></div>
-                <span>one city at a time</span>
+        {/* Main footer content */}
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
+            {/* Brand section */}
+            <div>
+              <div className="flex items-center gap-3 mb-6">
+                <div className="w-12 h-12 bg-emerald-600 rounded-xl flex items-center justify-center">
+                  <Leaf className="w-6 h-6 text-white" />
+                </div>
+                <div>
+                  <h2 className="text-2xl font-bold text-white">
+                    Citifarm
+                  </h2>
+                  <p className="text-emerald-400 text-sm">Urban Agriculture</p>
+                </div>
               </div>
-            </motion.div>
+              
+              <p className="text-gray-300 leading-relaxed mb-6 max-w-md">
+                Transforming urban spaces into sustainable food ecosystems with smart farming solutions.
+              </p>
+
+              {/* Stats */}
+              <div className="grid grid-cols-3 gap-4 mb-6">
+                <div className="text-center">
+                  <div className="text-xl font-bold text-emerald-400">500+</div>
+                  <div className="text-xs text-gray-400">Urban Farms</div>
+                </div>
+                <div className="text-center">
+                  <div className="text-xl font-bold text-cyan-400">50K+</div>
+                  <div className="text-xs text-gray-400">People Fed</div>
+                </div>
+                <div className="text-center">
+                  <div className="text-xl font-bold text-teal-400">80%</div>
+                  <div className="text-xs text-gray-400">Water Saved</div>
+                </div>
+              </div>
+
+              {/* Social Media */}
+              <div className="flex gap-2">
+                <a href="https://twitter.com" className="w-10 h-10 bg-neutral-800 rounded-lg flex items-center justify-center hover:bg-emerald-600 transition-colors">
+                  <span className="text-white font-bold text-sm">𝕏</span>
+                </a>
+                <a href="https://linkedin.com" className="w-10 h-10 bg-neutral-800 rounded-lg flex items-center justify-center hover:bg-cyan-600 transition-colors">
+                  <span className="text-white font-bold text-sm">in</span>
+                </a>
+                <a href="https://instagram.com" className="w-10 h-10 bg-neutral-800 rounded-lg flex items-center justify-center hover:bg-purple-600 transition-colors">
+                  <span className="text-white font-bold text-sm">📷</span>
+                </a>
+              </div>
+            </div>
+
+            {/* Quick Links, Services, and Contact in same row */}
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+              {/* Quick Links */}
+              <div>
+                <h3 className="font-bold text-lg mb-4 text-white">
+                  Quick Links
+                </h3>
+                <ul className="space-y-2">
+                  {['About Us', 'Our Solutions', 'Impact', 'Blog', 'Careers'].map((link, index) => (
+                    <li key={link}>
+                      <a
+                        href="#"
+                        className="text-gray-300 hover:text-emerald-400 transition-colors py-1 block"
+                      >
+                        {link}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+
+              {/* Services */}
+              <div>
+                <h3 className="font-bold text-lg mb-4 text-white">
+                  Services
+                </h3>
+                <ul className="space-y-2">
+                  {['Hydroponic Systems', 'Vertical Farming', 'Aquaponics Setup', 'Consulting', 'Training'].map((link, index) => (
+                    <li key={link}>
+                      <a
+                        href="#"
+                        className="text-gray-300 hover:text-cyan-400 transition-colors py-1 block"
+                      >
+                        {link}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+
+              {/* Contact */}
+              <div>
+                <h3 className="font-bold text-lg mb-4 text-white">
+                  Contact
+                </h3>
+                <div className="space-y-3">
+                  <div className="flex items-center gap-3 text-gray-300">
+                    <Mail className="w-4 h-4 text-emerald-400" />
+                    <div>
+                      <div className="text-sm">info@citifarm.co.ke</div>
+                    </div>
+                  </div>
+                  <div className="flex items-center gap-3 text-gray-300">
+                    <Phone className="w-4 h-4 text-cyan-400" />
+                    <div>
+                      <div className="text-sm">+254 700 123 456</div>
+                    </div>
+                  </div>
+                  <div className="flex items-center gap-3 text-gray-300">
+                    <MapPin className="w-4 h-4 text-teal-400" />
+                    <div>
+                      <div className="text-sm">Nairobi, Kenya</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
           </div>
-        </motion.div>
+        </div>
+
+        {/* Bottom section */}
+        <div className="border-t border-neutral-800">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
+            <div className="flex flex-col md:flex-row justify-between items-center gap-4">
+              <div className="text-gray-400 text-sm">
+                &copy; {currentYear} Citifarm. All rights reserved.
+              </div>
+              
+              <div className="flex items-center gap-4 text-sm">
+                <a href="#" className="text-gray-400 hover:text-emerald-400 transition-colors">Privacy</a>
+                <a href="#" className="text-gray-400 hover:text-emerald-400 transition-colors">Terms</a>
+                <a href="#" className="text-gray-400 hover:text-emerald-400 transition-colors">Cookies</a>
+              </div>
+              
+              <div className="flex items-center gap-2 text-gray-500 text-sm">
+                <span>Made with 🌱 in Nairobi</span>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
     </footer>
   )
